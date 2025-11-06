@@ -1,0 +1,29 @@
+/* Center the app content and give it a clean, calm look */
+:host {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  background-color: #f8fafc; /* soft gray background */
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  padding: 40px 20px;
+}
+
+/* Main title */
+h1 {
+  font-size: 2rem;
+  color: #1e293b; /* slate tone */
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+/* Add subtle card-like look for the assignment component */
+app-assignment {
+  background: #ffffff;
+  padding: 20px 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  width: 100%;
+  max-width: 500px;
+}

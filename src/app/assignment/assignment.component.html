@@ -1,0 +1,15 @@
+<div class="container">
+  <h2>My Simple Task Tracker</h2>
+
+  <form (submit)="addTask()">
+    <input [(ngModel)]="taskText" name="taskText" placeholder="Type a task" required />
+    <button type="submit">Add Task</button>
+  </form>
+
+  <ul>
+    <li *ngFor="let t of tasks; let i = index">
+      {{ i + 1 }}. {{ t }}
+      <button (click)="removeTask(i)">x</button>
+    </li>
+  </ul>
+</div>
